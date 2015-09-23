@@ -22,7 +22,7 @@
   * [[优化 | Optimization]]
   * [[长期缓存 | Long-term Caching]]
   * [[如何写一个加载器 | How to write a loader]]
-  * 如何写一个插件(How to write a plugin]]
+  * 如何写一个插件(How to write a plugin)
   * [[多个入口点 | Multiple entry points]](Multiple entry points)
   * [[库和扩展 | Library and externals]](Library and externals)
   * [[垫片模块 | Shimming modules]](Shimming modules)
