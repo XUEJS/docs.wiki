@@ -2,51 +2,57 @@
 
 Install [node.js](http://nodejs.org).
 
-node.js comes with a package manager called `npm`.
+node.js 中自带了一个叫做软件包管理器的工具 `npm`。
 
 ## webpack
 
-webpack can be installed through `npm`:
+通过 `npm` 安装 WebPack：
 
 ``` sh
 $ npm install webpack -g
 ```
 
-webpack is now installed globally and the `webpack` command is available.
+webpack 现在已经全局安装成功，并且在命令行中可以直接使用 `webpack` 命令。
 
-## Use webpack in a project
+## 在项目中使用 WebPack
 
-It's the best to have webpack also as dependency in your project. Through this you can choose a local webpack version and will not be forced to use the single global one.
+最好让webpack也作为你的项目中的依赖，这样你就可以选择一个本地的webpack版本，而不会被迫使用单一的全局版本。
 
-Add a `package.json` configuration file for `npm` with:
+为`npm`添加一个 `package.json` 配置文件：
 
 ``` sh
 $ npm init
 ```
 
-The answers to the questions are not so important if you don't want to publish your project to npm.
+如果你不想发布到 npm ，可忽略此问题
 
-Install and add `webpack` to the `package.json` with:
+在 `package.json` 中安装和添加 `webapck`:
 
 ``` sh
 $ npm install webpack --save-dev
 ```
 
-## Versions
+## 版本
 
-There are two versions of webpack available. The stable one and a beta version. The beta version is marked with a `-beta` in the version string. The beta version may contain fragile changes or experimental features and is less tested. See [[changelog]] for differences. For serious stuff you should use the stable version:
+有两个版本的 webpack 可用：一个稳定版和 beta 版本。
++ beta版会在版本号中增加 `-beta` 字符串予以区分
++ beta版包含无价值的变化或实验性的功能，且测试较少
++ 版本差异，请参阅[更新日志](changelog)
+
+对于正式的项目建议使用稳定版本：
 
 ``` sh
 $ npm install webpack@1.2.x --save-dev
 ```
 
-## Dev Tools
-If you want to use dev tools you should install it:
+## 开发工具
+
+如果你想使用开发工具，按照下面的方法进行安装：
+
 ``` sh
 $ npm install webpack-dev-server --save-dev
 ```
 
+## 继续阅读
 
-## Continue reading
-
-You can continue reading [[Usage]].
+您可以继续阅读 [如何使用](Usage)。
