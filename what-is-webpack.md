@@ -19,15 +19,13 @@ WebPack 获取模块的依赖关系，并产生表示这些模块的静态资产
 * 可以自定义每一个模块捆绑部件
 * 适用于大项目
 
-## How is webpack different? //怎么样的WebPack有什么不同？
+## webpack有什么不同?
 
-#### [[Code Splitting]]
+#### [代码分割](Code Splitting) (CodeSplitting)
 
-webpack has two types of dependencies in its dependency tree: sync and async. Async dependencies act as split points and form a new chunk. After the chunk tree is optimized, a file is emitted for each chunk.
-WebPack有两种类型的依赖关系树的依赖关系：同步和异步。异步依赖作为分割点，形成一个新的块。后的组块树进行了优化，一个文件被发射的每个组块。
+WebPack在依赖关系树中存在两种依赖关系：同步和异步。异步的依赖关系作为分割点，并形成一个新的chunk。当整个chunk树优化完成之后，会为每一个chunk生成一个文件。
 
-Read more about [[Code Splitting]].
-了解更多关于[代码分裂](Code Splitting)。
+了解更多有关[代码分裂](Code Splitting)的内容。
 
 #### [[Loaders]] //装载机
 
