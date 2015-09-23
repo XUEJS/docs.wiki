@@ -10,7 +10,7 @@
   * [[开发工具 | Dev Tools]]
   * [[故障排除 | Troubleshooting]]
 * 教程与示例
-  * [[入门 | http://webpack.github.io/docs/tutorials/getting-started/]]
+  * [入门](http://webpack.github.io/docs/tutorials/getting-started/)
   * [[教程列表 | List of tutorials]]
   * [[示例 | examples]]
 * 指南
@@ -23,12 +23,12 @@
   * [[长期缓存 | Long-term Caching]]
   * [[如何写一个加载器 | How to write a loader]]
   * 如何写一个插件(How to write a plugin]]
-  * [[多个入口点 | Multiple entry points)(Multiple entry points]]
-  * [[库和扩展 | Library and externals)(Library and externals]]
-  * [[垫片模块 | Shimming modules)(Shimming modules]]
+  * [[多个入口点 | Multiple entry points]](Multiple entry points)
+  * [[库和扩展 | Library and externals]](Library and externals)
+  * [[垫片模块 | Shimming modules]](Shimming modules)
   * [[测试 | Testing]]
   * [[构建性能 | Build performance]]
-  * [[模块热替换 | Hot Module Replacement with webpack)(Hot Module Replacement with webpack]]
+  * [[模块热替换 | Hot Module Replacement with webpack]](Hot Module Replacement with webpack)
   * [[比较 | Comparison]]
 * webpack 相关
   * [[使用 Grunt | Usage with grunt]]
