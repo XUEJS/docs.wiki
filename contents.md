@@ -3,7 +3,7 @@
   * [[什么是的WebPack？ | What is webpack]]
   * [[安装 | Installation]]
   * [[用法 | Usage]]
-  * [[请求模块 | Require Modules]]
+  * Require Modules
   * Vendor Modules
   * [[使用加载器 | Using Loaders]]
   * [[使用插件 | Using Plugins]]
