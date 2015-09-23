@@ -21,32 +21,27 @@ WebPack 获取模块的依赖关系，并产生表示这些模块的静态资产
 
 ## webpack有什么不同?
 
-#### [代码分割](Code Splitting) (CodeSplitting)
+#### [代码分割](Code Splitting) Code Splitting
 
 WebPack在依赖关系树中存在两种依赖关系：同步和异步。异步的依赖关系作为分割点，并形成一个新的chunk。当整个chunk树优化完成之后，会为每一个chunk生成一个文件。
 
-了解更多有关[代码分裂](Code Splitting)的内容。
+了解更多有关[代码分割](Code Splitting)的内容。
 
-#### [[Loaders]] //装载机
+#### [加载器](Loaders) Loaders
 
-webpack can only process JavaScript natively, but loaders are used to transform other resources into JavaScript. By doing so, every resource forms a module.
-WebPack只能处理JavaScript的本身，但加载器用于将其他资源成JavaScript。通过这样做，每一个资源构成的模块。
+WebPack只能处理JavaScript的本身，但加载器可以将其他资源处理成JavaScript。这样就可以将每个资源形成一个模块。
 
-Read more about [[Using loaders]] and [[Loaders]].
-了解更多关于[使用装载机](Using loaders)和[装载机](Loaders)。
+了解更多有关[使用装载机](Using loaders)和[装载机](Loaders)的内容。
 
-#### Clever parsing //聪明的解析
+#### 智能解析
 
-webpack has a clever parser that can process nearly every 3rd party library. It even allows expressions in dependencies like so `require("./templates/" + name + ".jade")`. It handles the most common module styles: [[CommonJs]] and [[AMD]].
-WebPack有一个聪明的分析器，可以处理几乎所有的第三方库。它甚至允许依赖关系表达式像这样`require（"./templates/" + name + ".jade"）。它可以处理最常见的模块风格：[[CommonJS]] 的[[AMD]]。
+WebPack有一个聪明的解析器，可以处理几乎所有的第三方库。它甚至允许依赖关系表达式，例如：`require（"./templates/" + name + ".jade"）。它可以处理最常见的模块风格：[[CommonJS]] 的[[AMD]]。
 
 Read more about [[expressions in dependencies | Context]], [[CommonJs]] and [[AMD]].
-了解更多关于[依赖关系的表达](expressions in dependencies | Context)，[[CommonJS]] 的 [[AMD]]。
+了解更多有关[依赖关系的表达](expressions in dependencies | Context)，[[CommonJS]] 和 [[AMD]]的内容。
 
-#### [[Plugin system | plugins]] //插件系统
+#### [插件系统](Plugin system | plugins)
 
-webpack features a rich plugin system. Most internal features are based on this plugin system. This allows you to customize webpack for your needs and distribute common plugins as open source.
-的WebPack拥有丰富的插件系统。大多数的内部功能都基于这个插件系统。这使您可以根据需要自定义的WebPack和分发常见的插件，开源。
+WebPack拥有丰富的插件系统。大多数的内部功能都基于这个插件系统。这使您可以根据需要自定义WebPack，并且可以发布常见的开源插件。
 
-Read more about [[Plugins]].
-了解更多关于[插件](Plugins)。
+了解更多有关[插件](Plugins)的内容。
