@@ -81,11 +81,8 @@ $ npm install xxx-loader --save-dev
 
 
 It's possible to specify the loaders in the `require` statement (or `define`, `require.ensure`, etc.). Just separate loaders from resource with `!`. Each part is resolved relative to the current directory.
-用 `require` 语句来指定加载器是很有可能的（或者 `define`, `require.ensure`, 等等）。
-通过 `!` 把加载器和资源分开。
-每个部件是相对于当前目录的
+用 `require` 语句来指定加载器（或者 `define`, `require.ensure`, 等等）。通过 `!` 把加载器和资源分开。只能在当前目录下解决每个部分
 
-这是可能的，以指定在所述装载机要求语句（或限定，require.ensure 等）。只是单独的装载机从资源使用！。每个部分被解析相对于当前目录。
 
 ``` javascript
 require("./loader!./dir/file.txt");
@@ -104,10 +101,9 @@ require("!style!css!less!bootstrap/less/bootstrap.less");
 ```
 
 
-## [[Configuration]] 构造
+## [[构造 | Configuration]] 
 
-You can bind loaders to a RegExp via configuration:
-您可以绑定装载机通过配置一个正则表达式：
+你可以通过配置一个正则表达式来绑定加载器：
 
 ``` javascript
 {
@@ -127,40 +123,34 @@ You can bind loaders to a RegExp via configuration:
 
 ## [[CLI]] 
 
-You can bind loaders to an extension via CLI:
-您可以绑定装载机通过CLI扩展：
+你可以通过CLI扩展来绑定加载器：
 
 ``` sh
 $ webpack --module-bind jade --module-bind 'css=style!css'
 ```
 
-This uses the loader "jade" for ".jade" files and the loaders "style" and "css" for ".css" files.
-它使用装载机“玉”为“.jade”文件和装载机“风格”和“CSS”为“的.css”的文件。
+使用名为“jade”的加载器来加载“.jade”文件，也可以用名为“style”和“css”的加载器来加载“.css”文件
 
-## Query parameters
-查询参数
+## 查询参数
 
-Loader can be passed query parameters via a query string (just like in the web). The query string is appended to the loader with `?`. i.e. `url-loader?mimetype=image/png`.
-Loader可以传递通过查询字符串查询参数（就像在网页）。查询字符串被附加到与加载程序？。即URL装载机？MIMETYPE =图像/ PNG。
+加载程序可以通过查询字符串 (就像web) 传递查询参数。查询字符串通过`?`追加到加载器后面。即：`url-loader?mimetype=image/png`.
 
-Note: The format of the query string is up to the loader. See format in the loader documentation. Most loaders accept parameters in the normal query format (`?key=value&key2=value2`) and as JSON object (`?{"key":"value","key2":"value2"}`).
-注意：在查询字符串的格式是高达装载机。见格式加载程序文档。大多数装载机接受正常的查询格式参数（键=值键2 =值？并作为JSON对象）（{“ 关键”：“值”，“KEY2”：“值2”}？）。
+注意：查询字符串的格式是由加载器决定的。请参阅加载程序文档中的格式。大多数加载器接受正常的查询格式参数(`?key=value&key2=value2`) 以及 JSON 对象 (`?{"key":"value","key2":"value2"}`).
+
 
 ### in `require`
-在要求
 
 ``` javascript
 require("url-loader?mimetype=image/png!./file.png");
 ```
 
 ### Configuration
-构造
 
 ``` javascript
 { test: /\.png$/, loader: "url-loader?mimetype=image/png" }
 ```
 
-or
+或者
 
 ``` javascript
 {
