@@ -1,29 +1,23 @@
-**webpack** 是一个 **模块 打包**.
+**webpack** 是一个 **模块打包** 工具。
 
-webpack takes modules with dependencies and generates static assets representing those modules.
-
-WebPack需要具有依赖性的模块，并产生表示这些模块的静态资产
+WebPack 获取模块的依赖关系，并产生表示这些模块的静态资产
 
 ![modules with dependencies ---webpack---> static assets](http://webpack.github.io/assets/what-is-webpack.png)
 
-## Why another module bundler?
-为什么另一个模块打捆
+## 为什么要开发另外的模块打包工具?
 
+现有的模块打包工具不适合用于大型项目（大的单页应用程序）。最紧迫的原因是开发其他的模块打包工具，可以通过模块化把[代码分割](Code Splitting)和静态资产完美地结合在一起。
 
-Existing module bundlers are not well suited for big projects (big single page applications). The most pressing reason for developing another module bundler was [[Code Splitting]] and that static assets should fit seamlessly together through modularization.
-现有的模块捆扎机不适合很好的大项目（大单页的应用程序）。最紧迫的原因，开发其它模块打捆是[代码分割](Code Splitting)和静态资产应该符合完美地结合在一起，通过模块化
+我试图扩大现有的模块打包工具，但它不可能实现所有目标。
 
-I tried to extend existing module bundlers, but it wasn't possible to achieve all goals.
-我试图延长现有的模块捆扎机，但它不可能实现所有目标。
+## 目标
 
-## Goals
-
-* Split the dependency tree into chunks loaded on demand //拆分依赖关系树成块按需加载
-* Keep initial loading time low //保持初始加载时间低
-* Every static asset should be able to be a module //每静态的资产应该能是一个模块
-* Ability to integrate 3rd-party libraries as modules //能够整合第三方库，模块
-* Ability to customize nearly every part of the module bundler //能够接近自定义模块打捆的每一个部分
-* Suited for big projects //适用于大项目
+* 把依赖关系树拆分成块，按需加载
+* 保持较低的初始加载时间
+* 每个静态资产应该对应一个模块
+* 可以将第三方库作为模块集成
+* 可以自定义每一个模块捆绑部件
+* 适用于大项目
 
 ## How is webpack different? //怎么样的WebPack有什么不同？
 
@@ -54,5 +48,7 @@ Read more about [[expressions in dependencies | Context]], [[CommonJs]] and [[AM
 #### [[Plugin system | plugins]] //插件系统
 
 webpack features a rich plugin system. Most internal features are based on this plugin system. This allows you to customize webpack for your needs and distribute common plugins as open source.
+的WebPack拥有丰富的插件系统。大多数的内部功能都基于这个插件系统。这使您可以根据需要自定义的WebPack和分发常见的插件，开源。
 
 Read more about [[Plugins]].
+了解更多关于[插件](Plugins)。
